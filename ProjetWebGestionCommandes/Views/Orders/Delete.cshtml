@@ -1,0 +1,74 @@
+﻿@model ProjetWebGestionCommandes.Models.Order
+
+@{
+    ViewData["Title"] = "Supprimer la Commande";
+}
+
+<div class="page-header">
+    <h1>Supprimer la Commande</h1>
+    <p class="lead text-danger">Êtes-vous sûr de vouloir supprimer cette commande ? Cette action est irréversible.</p>
+</div>
+
+<div class="card shadow-sm mb-4 form-card">
+    <div class="card-header bg-danger text-white">
+        <h5 class="mb-0">Détails de la Commande à Supprimer</h5>
+    </div>
+    <div class="card-body">
+        <dl class="row detail-list">
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.Customer)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.Customer.CompanyName)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.Employee)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.Employee.FirstName) @Html.DisplayFor(model => model.Employee.LastName)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.OrderDate)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.OrderDate)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.RequiredDate)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.RequiredDate)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShippedDate)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShippedDate)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipViaNavigation)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipViaNavigation.CompanyName)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.Freight)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.Freight)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipName)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipName)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipAddress)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipAddress)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipCity)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipCity)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipRegion)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipRegion)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipPostalCode)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipPostalCode)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipCountry)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipCountry)</dd>
+        </dl>
+
+        <form asp-action="Delete" class="mt-4">
+            <input type="hidden" asp-for="OrderId" />
+            <div class="d-flex justify-content-end button-group-details">
+                <button type="submit" class="btn btn-danger btn-lg custom-submit-button me-2">
+                    <i class="fas fa-trash-alt me-2"></i> Supprimer
+                </button>
+                <a asp-action="Index" class="btn btn-secondary btn-lg back-to-list-button">
+                    <i class="fas fa-arrow-alt-circle-left me-2"></i> Annuler et Retour à la Liste
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

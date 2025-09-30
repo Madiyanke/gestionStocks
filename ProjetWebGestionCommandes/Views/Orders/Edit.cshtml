@@ -1,0 +1,198 @@
+﻿@model ProjetWebGestionCommandes.Models.Order
+
+@{
+    ViewData["Title"] = "Modifier la Commande";
+    var productList = ViewData["productList"] as List<OrderDetail>;
+}
+
+<div class="page-header">
+    <h1>Modifier la Commande</h1>
+    <p class="lead">Mettez à jour les informations de la commande et ses détails.</p>
+</div>
+
+<div class="card shadow-sm mb-4 form-card">
+    <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Détails de la Commande</h5>
+    </div>
+    <div class="card-body">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+            <input type="hidden" asp-for="OrderId" />
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="CustomerId" class="form-label"></label>
+                        <select asp-for="CustomerId" class="form-control" asp-items="ViewBag.CustomerId"></select>
+                        <span asp-validation-for="CustomerId" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="EmployeeId" class="form-label"></label>
+                        <select asp-for="EmployeeId" class="form-control" asp-items="ViewBag.EmployeeId"></select>
+                        <span asp-validation-for="EmployeeId" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="form-group mb-3">
+                        <label asp-for="OrderDate" class="form-label"></label>
+                        <input asp-for="OrderDate" class="form-control" type="date" /> @* Ajouté type="date" pour un meilleur contrôle *@
+                        <span asp-validation-for="OrderDate" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="form-group mb-3">
+                        <label asp-for="RequiredDate" class="form-label"></label>
+                        <input asp-for="RequiredDate" class="form-control" type="date" /> @* Ajouté type="date" *@
+                        <span asp-validation-for="RequiredDate" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="form-group mb-3">
+                        <label asp-for="ShippedDate" class="form-label"></label>
+                        <input asp-for="ShippedDate" class="form-control" type="date" /> @* Ajouté type="date" *@
+                        <span asp-validation-for="ShippedDate" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="ShipVia" class="form-label"></label>
+                        <select asp-for="ShipVia" class="form-control" asp-items="ViewBag.ShipVia"></select>
+                        <span asp-validation-for="ShipVia" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="Freight" class="form-label"></label>
+                        <input asp-for="Freight" class="form-control" />
+                        <span asp-validation-for="Freight" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <h5 class="mt-4 mb-3">Informations de Livraison</h5>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="ShipName" class="form-label"></label>
+                        <input asp-for="ShipName" class="form-control" />
+                        <span asp-validation-for="ShipName" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="ShipAddress" class="form-label"></label>
+                        <input asp-for="ShipAddress" class="form-control" />
+                        <span asp-validation-for="ShipAddress" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="form-group mb-3">
+                        <label asp-for="ShipCity" class="form-label"></label>
+                        <input asp-for="ShipCity" class="form-control" />
+                        <span asp-validation-for="ShipCity" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="form-group mb-3">
+                        <label asp-for="ShipRegion" class="form-label"></label>
+                        <input asp-for="ShipRegion" class="form-control" />
+                        <span asp-validation-for="ShipRegion" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="form-group mb-3">
+                        <label asp-for="ShipPostalCode" class="form-label"></label>
+                        <input asp-for="ShipPostalCode" class="form-control" />
+                        <span asp-validation-for="ShipPostalCode" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="form-group mb-3">
+                        <label asp-for="ShipCountry" class="form-label"></label>
+                        <input asp-for="ShipCountry" class="form-control" />
+                        <span asp-validation-for="ShipCountry" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group mt-4">
+                <button type="submit" class="btn btn-primary btn-lg custom-submit-button">
+                    <i class="fas fa-save me-2"></i> Enregistrer les modifications
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="card shadow-sm mb-4 form-card">
+    <div class="card-header bg-info text-white">
+        <h5 class="mb-0">Détails des Produits de la Commande</h5>
+    </div>
+    <div class="card-body">
+        @if (productList != null && productList.Any())
+        {
+            <div class="table-responsive">
+                <table class="table table-hover table-striped orders-table">
+                    <thead class="table-header-custom">
+                        <tr>
+                            <th>ID Produit</th>
+                            <th>Nom Produit</th> @* Supposons que Product a un champ ProductName *@
+                            <th>Prix Unitaire</th>
+                            <th>Quantité</th>
+                            <th>Total</th>
+                            <th class="text-center">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in productList)
+                        {
+                            <tr>
+                                <td data-label="ID Produit">@item.ProductId</td>
+                                <td data-label="Nom Produit">@item.Product?.ProductName</td> @* Accès au nom du produit si la relation est chargée. Utilisation de ?. pour éviter les erreurs si Product est null *@
+                                <td data-label="Prix Unitaire">@Html.DisplayFor(modelItem => item.UnitPrice)</td>
+                                <td data-label="Quantité">@Html.DisplayFor(modelItem => item.Quantity)</td>
+                                <td data-label="Total">@((item.UnitPrice * item.Quantity).ToString("C"))</td> @* Calcul et formatage du total *@
+                                <td class="text-center action-buttons-cell">
+                                    <a class="btn btn-warning btn-sm action-button"
+                                       href="@Url.Action("EditProd", "Orders", new { OrderId = item.OrderId, ProductId = item.ProductId })">
+                                        <i class="fas fa-edit"></i> Modifier le produit
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="alert alert-warning text-center" role="alert">
+                <p class="mb-0">Aucun produit associé à cette commande.</p>
+                <a class="btn btn-success mt-3" href="@Url.Action("AddProd", "Orders", new { OrderId = Model.OrderId })">
+                    <i class="fas fa-plus-circle me-1"></i> Ajouter un produit
+                </a>
+            </div>
+        }
+    </div>
+</div>
+
+<div class="d-flex justify-content-end mt-4">
+    <a asp-action="Index" class="btn btn-secondary back-to-list-button">
+        <i class="fas fa-arrow-alt-circle-left me-2"></i> Retour à la Liste
+    </a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

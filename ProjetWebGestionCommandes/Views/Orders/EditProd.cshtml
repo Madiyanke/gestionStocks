@@ -1,0 +1,82 @@
+﻿@model ProjetWebGestionCommandes.Models.OrderDetail
+
+@{
+    ViewData["Title"] = "Modifier Produit de la Commande";
+    var product = ViewData["product"] as OrderDetail;
+    var productName = ViewData["productName"] as string;
+
+    // Assurez-vous que 'product' n'est pas null avant d'y accéder
+    // (cela devrait être géré par le contrôleur, mais c'est une bonne pratique de sécurité)
+    if (product == null)
+    {
+        // Ou redirigez vers une page d'erreur/liste
+        <div class="alert alert-danger">Erreur: Détails du produit introuvables.</div>
+        return;
+    }
+}
+
+<div class="page-header">
+    <h1><i class="fas fa-edit me-2"></i> Modifier Produit de la Commande</h1>
+    <p class="lead">Mettez à jour les informations pour le produit **@productName** (ID: @product.ProductId) de la commande **#@product.OrderId**.</p>
+</div>
+
+<div class="card shadow-sm mb-4 form-card">
+    <div class="card-header bg-primary text-white">
+        <h5 class="mb-0"><i class="fas fa-box me-2"></i> Détails du Produit de la Commande</h5>
+    </div>
+    <div class="card-body">
+        <form asp-action="EditProd" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+            
+            @* Champs cachés pour l'ID de la commande et l'ID du produit pour le POST *@
+            <input type="hidden" asp-for="OrderId" value="@product.OrderId"/>
+            <input type="hidden" asp-for="ProductId" value="@product.ProductId"/>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label class="control-label fw-bold">Nom du Produit</label>
+                        <input class="form-control" readonly value="@productName"/>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="UnitPrice" class="control-label fw-bold"></label>
+                        <input asp-for="UnitPrice" class="form-control" value="@product.UnitPrice" />
+                        <span asp-validation-for="UnitPrice" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="Quantity" class="control-label fw-bold"></label>
+                        <input asp-for="Quantity" class="form-control" value="@product.Quantity" />
+                        <span asp-validation-for="Quantity" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="Discount" class="control-label fw-bold"></label>
+                        <input asp-for="Discount" class="form-control" value="@product.Discount" />
+                        <span asp-validation-for="Discount" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-end mt-4">
+                <button type="submit" class="btn btn-warning me-2 action-button">
+                    <i class="fas fa-save me-2"></i> Enregistrer les modifications
+                </button>
+                <a asp-action="Edit" asp-controller="Orders" asp-route-id="@product.OrderId" class="btn btn-secondary action-button">
+                    <i class="fas fa-arrow-alt-circle-left me-2"></i> Retour à la commande
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

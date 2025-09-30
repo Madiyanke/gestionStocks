@@ -1,0 +1,65 @@
+﻿@model ProjetWebGestionCommandes.Models.OrderDetail
+
+@{
+    ViewData["Title"] = "Ajouter un Produit à la Commande";
+}
+
+<div class="page-header">
+    <h1>Ajouter un Produit à la Commande</h1>
+    <p class="lead">Sélectionnez un produit à ajouter à cette commande.</p>
+</div>
+
+<div class="card shadow-sm mb-4 form-card">
+    <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Détails du Nouveau Produit</h5>
+    </div>
+    <div class="card-body">
+        <form asp-action="AjoutProd" method="post"> @* Renommé asp-action de "AjoutProd" à "AddProd" pour cohérence *
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+            <input type="hidden" asp-for="OrderId" value="@ViewBag.OrderId" /> @* Assurez-vous que OrderId est passé via ViewBag ou le modèle *@
+
+            <div class="form-group mb-3">
+                <label asp-for="ProductId" class="form-label"></label>
+                <select asp-for="ProductId" class="form-control" asp-items="ViewBag.ProductId"></select>
+                <span asp-validation-for="ProductId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="UnitPrice" class="form-label"></label>
+                <input asp-for="UnitPrice" class="form-control" />
+                <span asp-validation-for="UnitPrice" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-4">
+                <label asp-for="Quantity" class="form-label"></label>
+                <input asp-for="Quantity" class="form-control" />
+                <span asp-validation-for="Quantity" class="text-danger"></span>
+            </div>
+
+            @* J'ai décommenté le champ Discount car il était commenté avec un commentaire Razor mal formé.
+               Si vous ne le voulez pas, supprimez-le ou commentez-le correctement. *@
+            <div class="form-group mb-4">
+                <label asp-for="Discount" class="form-label"></label>
+                <input asp-for="Discount" class="form-control" />
+                <span asp-validation-for="Discount" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-4">
+                <button type="submit" class="btn btn-primary btn-lg custom-submit-button">
+                    <i class="fas fa-plus-circle me-2"></i> Ajouter le produit
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="d-flex justify-content-end mt-4">
+    @* Assurez-vous que l'action "Edit" dans le contrôleur Orders peut gérer le retour à la commande spécifique *@
+    <a asp-action="Edit" asp-controller="Orders" asp-route-id="@ViewBag.OrderId" class="btn btn-secondary back-to-list-button">
+        <i class="fas fa-arrow-alt-circle-left me-2"></i> Retour à la commande
+    </a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

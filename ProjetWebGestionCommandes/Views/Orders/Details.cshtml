@@ -1,0 +1,119 @@
+﻿@model ProjetWebGestionCommandes.Models.Order
+
+@{
+    ViewData["Title"] = "Détails de la Commande";
+    var productList = ViewData["productList"] as List<OrderDetail>;
+}
+
+<div class="page-header">
+    <h1>Détails de la Commande</h1>
+    <p class="lead">Visualisez toutes les informations concernant cette commande.</p>
+</div>
+
+<div class="card shadow-sm mb-4 form-card">
+    <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Informations Principales de la Commande</h5>
+    </div>
+    <div class="card-body">
+        <dl class="row detail-list">
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.Customer)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.Customer.CompanyName)</dd> @* Afficher le nom de l'entreprise *@
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.Employee)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.Employee.FirstName) @Html.DisplayFor(model => model.Employee.LastName)</dd> @* Nom de l'employé *@
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.OrderDate)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.OrderDate)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.RequiredDate)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.RequiredDate)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShippedDate)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShippedDate)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipViaNavigation)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipViaNavigation.CompanyName)</dd> @* Nom du transporteur *@
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.Freight)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.Freight)</dd>
+        </dl>
+    </div>
+</div>
+
+<div class="card shadow-sm mb-4 form-card">
+    <div class="card-header bg-primary text-white">
+        <h5 class="mb-0">Adresse de Livraison</h5>
+    </div>
+    <div class="card-body">
+        <dl class="row detail-list">
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipName)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipName)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipAddress)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipAddress)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipCity)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipCity)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipRegion)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipRegion)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipPostalCode)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipPostalCode)</dd>
+
+            <dt class="col-sm-4 col-md-3">@Html.DisplayNameFor(model => model.ShipCountry)</dt>
+            <dd class="col-sm-8 col-md-9">@Html.DisplayFor(model => model.ShipCountry)</dd>
+        </dl>
+    </div>
+</div>
+
+<div class="card shadow-sm mb-4 form-card">
+    <div class="card-header bg-info text-white">
+        <h5 class="mb-0">Produits de la Commande</h5>
+    </div>
+    <div class="card-body">
+        @if (productList != null && productList.Any())
+        {
+            <div class="table-responsive">
+                <table class="table table-hover table-striped orders-table">
+                    <thead class="table-header-custom">
+                        <tr>
+                            <th>ID Produit</th>
+                            <th>Nom Produit</th> @* Supposons que Product a un champ ProductName *@
+                            <th>Prix Unitaire</th>
+                            <th>Quantité</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in productList)
+                        {
+                            <tr>
+                                <td data-label="ID Produit">@item.ProductId</td>
+                                <td data-label="Nom Produit">@item.Product?.ProductName</td> @* Accès au nom du produit si la relation est chargée. Utilisation de ?. pour éviter les erreurs si Product est null *@
+                                <td data-label="Prix Unitaire">@Html.DisplayFor(modelItem => item.UnitPrice)</td>
+                                <td data-label="Quantité">@Html.DisplayFor(modelItem => item.Quantity)</td>
+                                <td data-label="Total">@((item.UnitPrice * item.Quantity).ToString("C"))</td> @* Calcul et formatage du total *@
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="alert alert-warning text-center" role="alert">
+                <p class="mb-0">Aucun produit associé à cette commande.</p>
+            </div>
+        }
+    </div>
+</div>
+
+<div class="d-flex justify-content-end mt-4 button-group-details">
+    <a asp-action="Edit" asp-route-id="@Model?.OrderId" class="btn btn-warning me-2 edit-details-button">
+        <i class="fas fa-edit me-2"></i> Modifier
+    </a>
+    <a asp-action="Index" class="btn btn-secondary back-to-list-button">
+        <i class="fas fa-arrow-alt-circle-left me-2"></i> Retour à la Liste
+    </a>
+</div>

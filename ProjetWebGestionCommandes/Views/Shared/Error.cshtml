@@ -1,0 +1,31 @@
+﻿@model ErrorViewModel
+@{
+    ViewData["Title"] = "Oups ! Une erreur est survenue"; // Titre plus convivial pour l'onglet du navigateur
+}
+
+<div class="text-center mt-5 mb-5">
+    <h1 class="display-4 text-danger">Oups !</h1> <h2 class="text-secondary mt-3 mb-4">Une erreur inattendue est survenue lors du traitement de votre demande.</h2>
+
+    @if (Model.ShowRequestId)
+    {
+        <p class="mt-4">
+            <strong>ID de la Requête :</strong> <code class="bg-light p-2 rounded">@Model.RequestId</code>
+        </p>
+    }
+
+    <div class="alert alert-info mt-5" role="alert">
+        <h4 class="alert-heading">Mode Développement</h4>
+        <p>
+            En mode <strong>Développement</strong>, des informations plus détaillées sur l'erreur sont affichées.
+        </p>
+        <hr>
+        <p class="mb-0">
+            <strong>Attention :</strong> Le mode <strong>Développement</strong> ne doit pas être activé pour les applications déployées en production,
+            car il peut révéler des informations sensibles aux utilisateurs finaux.
+            Pour le débogage local, activez l'environnement <strong>Développement</strong> en définissant la variable d'environnement <strong>ASPNETCORE_ENVIRONMENT</strong> sur <strong>Development</strong>
+            et redémarrez l'application.
+        </p>
+    </div>
+
+    <a href="@Url.Action("Index", "Home")" class="btn btn-primary mt-5">Retour à l'accueil</a>
+</div>

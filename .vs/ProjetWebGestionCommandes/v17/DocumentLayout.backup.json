@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\orders\\editprod.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\orders\\editprod.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\orders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\orders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\orders\\ajoutprod.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\orders\\ajoutprod.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\views\\orderdetails\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\views\\orderdetails\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\data\\northwindcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\data\\northwindcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\models\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\models\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|d:\\projetasp.net\\projetwebgestioncommandes\\projetwebgestioncommandes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9996CF-B0B7-4C89-8FC5-6675D2329221}|ProjetWebGestionCommandes\\ProjetWebGestionCommandes.csproj|solutionrelative:projetwebgestioncommandes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditProd.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\EditProd.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Orders\\EditProd.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\EditProd.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Orders\\EditProd.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\appsettings.json",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\appsettings.json",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\appsettings.json",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T13:24:12.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Orders\\Delete.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Delete.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Orders\\Delete.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAQwEoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:24:12.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAkwBsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:24:12.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AjoutProd.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\AjoutProd.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Orders\\AjoutProd.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\AjoutProd.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Orders\\AjoutProd.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAADAAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Orders\\Create.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Create.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Orders\\Create.cshtml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAH8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Orders\\Details.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Details.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Orders\\Details.cshtml",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAYwHYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:11.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Orders\\Edit.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Edit.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Orders\\Edit.cshtml",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAYwMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAF4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAADoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\OrderDetails\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\OrderDetails\\Index.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\OrderDetails\\Index.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\OrderDetails\\Index.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAcwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:24:12.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T14:55:25.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T15:07:00.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T15:08:15.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderDetailsController.cs",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Controllers\\OrderDetailsController.cs",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Controllers\\OrderDetailsController.cs",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Controllers\\OrderDetailsController.cs",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Controllers\\OrderDetailsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:24:12.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NorthwindContext.cs",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Data\\NorthwindContext.cs",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Data\\NorthwindContext.cs",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Data\\NorthwindContext.cs",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Data\\NorthwindContext.cs",
+              "ViewState": "AQIAAIwAAAAAqJmZmZkswAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:24:12.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderManager.cs",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Models\\OrderManager.cs",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Models\\OrderManager.cs",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Models\\OrderManager.cs",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Models\\OrderManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:24:12.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Program.cs",
+              "RelativeDocumentMoniker": "ProjetWebGestionCommandes\\Program.cs",
+              "ToolTip": "D:\\ProjetASP.NET\\ProjetWebGestionCommandes\\ProjetWebGestionCommandes\\Program.cs",
+              "RelativeToolTip": "ProjetWebGestionCommandes\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:24:12.562Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

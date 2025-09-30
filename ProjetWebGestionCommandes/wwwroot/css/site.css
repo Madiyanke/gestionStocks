@@ -1,0 +1,476 @@
+﻿/* Styles généraux pour un look moderne et épuré */
+/* Remplacer le style existant pour body */
+body {
+    background-color: #f0f2f5; /* Un gris très clair, moderne */
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; /* Police de caractère claire et lisible */
+    color: #333; /* Couleur de texte plus douce */
+    margin-bottom: 60px; /* Garde la marge pour le pied de page */
+}
+
+/* En-tête de navigation - Surcharger les styles existants */
+.navbar {
+    background-color: #2c3e50 !important; /* Un bleu foncé/gris anthracite pour la barre de navigation. Cette règle n'est PAS appliquée actuellement. */
+    border-bottom: none !important; /* Supprime la bordure inférieure existante et force la suppression */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important; /* Force l'ombre */
+}
+
+/* Cibler les liens directement à l'intérieur de la navbar, avec une spécificité accrue */
+.navbar-nav .nav-link, /* Ajouté pour cibler plus spécifiquement les liens */
+.navbar-brand {
+    color: #333 !important; /* TEXTE DE NAVIGATION EN GRIS TRÈS FONCÉ (presque noir) pour être visible sur fond blanc */
+    font-weight: 500; /* Légèrement plus gras */
+    transition: color 0.3s ease; /* Transition douce au survol */
+}
+
+.navbar-nav .nav-link:hover { /* Spécificité accrue pour le survol aussi */
+    color: #000000 !important; /* Noir au survol */
+}
+
+/* Si l'icône du "toggler" (le burger menu sur mobile) est invisible */
+.navbar-toggler-icon {
+    /* Si le fond reste blanc, l'icône noire par défaut de Bootstrap devrait être visible. */
+    /* Si le fond était sombre, il faudrait la rendre blanche (filter: invert(100%);) */
+    /* Pour l'instant, on la laisse par défaut si le fond est blanc. */
+}
+
+/* Pour le cas où le border-top et border-bottom de la nav persistent */
+.navbar.border-top,
+.navbar.border-bottom {
+    border-top: none !important;
+    border-bottom: none !important;
+}
+
+/* Conteneur principal (pour les pages rendues par @RenderBody) */
+.container {
+    background-color: #ffffff; /* Fond blanc pour le contenu */
+    border-radius: 8px; /* Bords arrondis */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Ombre plus prononcée */
+    padding: 30px; /* Plus d'espace intérieur */
+    margin-top: 20px; /* Espace au-dessus du contenu */
+    margin-bottom: 20px;
+}
+
+/* Pied de page - Surcharger les styles existants */
+.footer {
+    position: relative; /* Change de absolute à relative pour s'adapter au contenu */
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+    background-color: #2c3e50; /* Même couleur que la nav bar pour la cohérence */
+    color: #ffffff; /* Texte en blanc */
+    padding: 15px 0; /* Espacement */
+    text-align: center;
+    border-top: none; /* Supprime la bordure supérieure existante */
+}
+.footer a {
+    color: #bbdefb; /* Lien du pied de page plus clair */
+}
+
+/* Styles pour le slogan de la page d'accueil (Home/Index.cshtml) */
+.main-slogan {
+    font-family: 'Montserrat', sans-serif; /* Une police moderne et percutante */
+    font-size: 3.5rem; /* Taille plus grande */
+    color: #2c3e50; /* Couleur foncée élégante */
+    text-align: center;
+    margin-top: 40px; /* Espace au-dessus */
+    margin-bottom: 40px; /* Espace en dessous */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2); /* Ombre plus douce */
+    letter-spacing: 1.5px; /* Légèrement espacé */
+}
+
+/* Amélioration du carrousel (Home/Index.cshtml) */
+.carousel-item img {
+    max-height: 500px; /* Limite la hauteur des images du carrousel */
+    object-fit: cover; /* Assure que l'image couvre bien la zone sans déformation */
+    border-radius: 12px; /* Bords plus arrondis pour les images */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15); /* Ombre plus marquée pour le carrousel */
+}
+
+.carousel-indicators li {
+    background-color: #2c3e50; /* Couleur des indicateurs */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0,0,0,0.5); /* Fond semi-transparent pour les flèches */
+    border-radius: 50%; /* Rend les flèches rondes */
+    padding: 15px; /* Augmente la taille des zones cliquables */
+}
+
+/* Anciens styles conservés et ajustés si nécessaire */
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}
+
+a {
+    color: #0366d6; /* Couleur des liens, peut être ajustée */
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #1b6ec2; /* Couleur des boutons primaires, peut être ajustée */
+    border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+    color: #fff;
+    background-color: #1b6ec2; /* Couleur active pour les nav-pills */
+    border-color: #1861ac;
+}
+
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.border-top {
+    border-top: 1px solid #e5e5e5; /* Conserve la bordure par défaut, mais les nouvelles règles la surchargent si nécessaire */
+}
+.border-bottom {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow {
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy {
+    font-size: 1rem;
+    line-height: inherit;
+}
+/* Styles pour la section "Pourquoi choisir notre solution ?" */
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    color: #34495e; /* Un gris-bleu foncé */
+    margin-bottom: 50px;
+    position: relative;
+}
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #3498db; /* Un accent bleu */
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.feature-grid {
+    margin-top: 30px;
+    display: flex; /* Utilise Flexbox pour aligner les éléments */
+    justify-content: center; /* Centre les éléments */
+    flex-wrap: wrap; /* Permet aux éléments de passer à la ligne */
+}
+
+.feature-item {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    padding: 30px;
+    text-align: center;
+    margin: 15px; /* Marge entre les blocs */
+    flex: 1; /* Permet aux éléments de s'étendre */
+    min-width: 280px; /* Largeur minimale pour le responsive */
+    max-width: 350px; /* Largeur maximale pour les blocs */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-10px); /* Effet de survol */
+    box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: #3498db; /* Couleur de l'icône (bleu) */
+    margin-bottom: 20px;
+}
+
+.feature-item h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.feature-item p {
+    color: #7f8c8d; /* Gris pour le texte */
+    line-height: 1.6;
+}
+/* Styles spécifiques pour la page Liste des Commandes (Orders/Index.cshtml) */
+
+.page-header {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.page-header .lead {
+    font-size: 1.25rem;
+    color: #555;
+}
+
+/* Formulaire de recherche */
+.search-form-container {
+    max-width: 600px; /* Limite la largeur du formulaire de recherche */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.search-input {
+    border-radius: 25px; /* Bords arrondis pour l'input de recherche */
+    padding: 10px 20px;
+    border: 1px solid #ced4da;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.075);
+}
+
+.search-button {
+    background-color: #3498db; /* Bleu pour le bouton de recherche */
+    border-color: #3498db;
+    border-radius: 25px; /* Bords arrondis */
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.search-button:hover {
+    background-color: #217dbb;
+    border-color: #217dbb;
+    transform: translateY(-2px); /* Léger effet de survol */
+}
+
+/* Bouton Nouvelle Commande */
+.new-order-button {
+    border-radius: 25px; /* Bords arrondis */
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.new-order-button:hover {
+    transform: translateY(-2px);
+}
+
+/* Tableau des commandes */
+.orders-table {
+    border-collapse: separate; /* Permet d'appliquer border-radius aux cellules */
+    border-spacing: 0; /* Supprime l'espace entre les cellules */
+    border-radius: 12px; /* Bords arrondis pour tout le tableau */
+    overflow: hidden; /* Cache le contenu qui dépasse les bords arrondis */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08); /* Ombre plus douce pour le tableau */
+    margin-top: 30px;
+}
+
+.orders-table thead.table-header-custom {
+    background-color: #2c3e50; /* Fond sombre pour l'en-tête du tableau */
+    color: white; /* Texte blanc pour l'en-tête */
+}
+
+.orders-table thead.table-header-custom th {
+    padding: 15px;
+    border-bottom: none; /* Supprime la bordure par défaut de Bootstrap */
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.orders-table tbody tr {
+    background-color: #ffffff; /* Fond blanc pour les lignes du corps */
+    transition: background-color 0.3s ease;
+}
+
+.orders-table tbody tr:hover {
+    background-color: #f8f9fa; /* Léger gris au survol */
+}
+
+.orders-table tbody td {
+    padding: 12px 15px;
+    vertical-align: middle;
+    border-top: 1px solid #dee2e6; /* Bordure légère entre les lignes */
+}
+
+/* Styles pour les boutons d'action dans le tableau */
+.action-buttons-cell .btn {
+    margin: 3px; /* Petite marge entre les boutons */
+    border-radius: 20px; /* Bords très arrondis pour les boutons d'action */
+    font-weight: 500;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.action-buttons-cell .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Icônes dans les boutons */
+.action-buttons-cell .btn i {
+    margin-right: 5px;
+}
+
+/* Ajustements pour les petits écrans */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+    .page-header .lead {
+        font-size: 1rem;
+    }
+    .search-form-container {
+        flex-direction: column; /* Empile les éléments de recherche */
+    }
+    .search-input {
+        margin-bottom: 10px; /* Marge en bas pour l'input empilé */
+        margin-right: 0 !important; /* Supprime la marge à droite */
+    }
+    .col-md-4.text-end {
+        text-align: center !important; /* Centre le bouton Nouveau sur mobile */
+        margin-top: 20px;
+    }
+    .orders-table thead {
+        display: none; /* Cache l'en-tête du tableau sur mobile */
+    }
+    .orders-table tbody, .orders-table tr, .orders-table td {
+        display: block; /* Transforme les lignes et cellules en blocs */
+        width: 100%;
+    }
+    .orders-table tr {
+        margin-bottom: 15px;
+        border: 1px solid #dee2e6;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .orders-table td {
+        text-align: right;
+        padding-left: 50%; /* Espace pour le label */
+        position: relative;
+        border-bottom: 1px dashed #eee;
+    }
+    .orders-table td:last-child {
+        border-bottom: none;
+    }
+    .orders-table td::before {
+        content: attr(data-label); /* Utilise l'attribut data-label pour afficher le nom de la colonne */
+        position: absolute;
+        left: 15px;
+        width: calc(50% - 30px);
+        padding-right: 10px;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+        color: #555;
+    }
+    .action-buttons-cell {
+        text-align: center !important; /* Centre les boutons d'action sur mobile */
+        padding-top: 15px !important;
+        padding-bottom: 15px !important;
+    }
+}
+/* Styles spécifiques pour les pages Formulaires (Edit, Create) et Détails */
+
+.form-card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.form-card .card-header {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    padding: 18px 25px;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.form-card .card-body {
+    padding: 30px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    padding: 10px 15px;
+    font-size: 1rem;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25); /* Bleu du bouton de recherche */
+}
+
+/* Styles pour les boutons de formulaire */
+.custom-submit-button,
+.edit-details-button,
+.back-to-list-button {
+    border-radius: 25px; /* Bords arrondis */
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-submit-button:hover,
+.edit-details-button:hover,
+.back-to-list-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Styles pour les listes de détails (dl) */
+.detail-list dt {
+    font-weight: 600;
+    color: #34495e; /* Gris-bleu foncé */
+    padding-bottom: 5px;
+}
+
+.detail-list dd {
+    margin-bottom: 15px; /* Espacement entre les lignes de détails */
+    color: #555;
+}
+
+/* Ajustements pour les messages d'alerte dans les formulaires */
+.alert.alert-warning {
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 1.1rem;
+}
+
+/* Responsive pour les formulaires sur petits écrans */
+@media (max-width: 768px) {
+    .form-card .card-body {
+        padding: 20px;
+    }
+    .form-group {
+        margin-bottom: 20px !important;
+    }
+    .custom-submit-button,
+    .edit-details-button,
+    .back-to-list-button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .button-group-details {
+        flex-direction: column; /* Empile les boutons */
+    }
+}

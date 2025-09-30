@@ -1,0 +1,101 @@
+﻿@model IEnumerable<ProjetWebGestionCommandes.Models.Order>
+
+@{
+    ViewData["Title"] = "Liste des Commandes"; // Titre de la page pour l'onglet du navigateur
+}
+
+<div class="page-header">
+    <h1>Liste des Commandes</h1>
+    <p class="lead">Gérez toutes vos commandes efficacement.</p>
+</div>
+
+<div class="row mb-4 align-items-center">
+    <!-- Formulaire de recherche -->
+    <div class="col-md-8">
+        <form asp-action="Index" method="get" class="d-flex search-form-container">
+            <input type="search" name="recher" class="form-control search-input me-2" placeholder="Rechercher par N° Commande ou N° Client..." value="@ViewBag.recher" />
+            <button type="submit" class="btn btn-primary search-button">
+                <i class="fas fa-search me-1"></i> Rechercher
+            </button>
+        </form>
+    </div>
+    <!-- Bouton Nouveau -->
+    <div class="col-md-4 text-end">
+        <a class="btn btn-success new-order-button" asp-action="Create">
+            <i class="fas fa-plus-circle me-1"></i> Nouvelle Commande
+        </a>
+    </div>
+</div>
+
+@if (Model != null && Model.Any())
+{
+    <div class="table-responsive">
+        <table class="table table-hover table-striped orders-table">
+            <thead class="table-header-custom">
+                <tr>
+                    <th>Numéro Commande</th>
+                    <th>Client</th>
+                    <th>Date Commande</th>
+                    <th>Date Requise</th>
+                    <th>Date Expédition</th>
+                    <th>Fret</th>
+                    <th>Nom Livraison</th>
+                    <th>Adresse Livraison</th>
+                    @* Les colonnes commentées sont conservées ainsi pour l'instant *@
+                    @* <th>Ville Livraison</th>
+                    <th>Région Livraison</th>
+                    <th>Code Postal Livraison</th>
+                    <th>Pays Livraison</th>
+                    <th>Client (Détail)</th>
+                    <th>Employé</th>
+                    <th>Transporteur</th> *@
+                    <th class="text-center">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.OrderId)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Customer.CompanyName)</td> @* Afficher le nom de l'entreprise du client *@
+                        <td>@Html.DisplayFor(modelItem => item.OrderDate)</td>
+                        <td>@Html.DisplayFor(modelItem => item.RequiredDate)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ShippedDate)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Freight)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ShipName)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ShipAddress)</td>
+                        @* Les cellules commentées sont conservées ainsi pour l'instant *@
+                        @* <td>@Html.DisplayFor(modelItem => item.ShipCity)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ShipRegion)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ShipPostalCode)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ShipCountry)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Customer.CustomerId)</td>
+                        <td>@Html.DisplayFor(modelItem => item.Employee.EmployeeId)</td>
+                        <td>@Html.DisplayFor(modelItem => item.ShipViaNavigation.ShipperId)</td> *@
+                        <td class="text-center action-buttons-cell">
+                            <a class="btn btn-info btn-sm action-button" asp-action="Details" asp-route-id="@item.OrderId">
+                                <i class="fas fa-info-circle"></i> Détails
+                            </a>
+                            <a class="btn btn-warning btn-sm action-button" asp-action="Edit" asp-route-id="@item.OrderId">
+                                <i class="fas fa-edit"></i> Modifier
+                            </a>
+                            <a class="btn btn-danger btn-sm action-button" asp-action="Delete" asp-route-id="@item.OrderId"
+                               onclick="return confirm('Êtes-vous sûr de vouloir supprimer cette commande ?');">
+                                <i class="fas fa-trash-alt"></i> Supprimer
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+else
+{
+    <div class="alert alert-info text-center mt-5" role="alert">
+        <h4 class="alert-heading">Aucune commande trouvée !</h4>
+        <p>Il n'y a actuellement aucune commande à afficher. Commencez par en créer une nouvelle.</p>
+        <hr>
+        <p class="mb-0">Cliquez sur le bouton "Nouvelle Commande" ci-dessus pour ajouter votre première commande.</p>
+    </div>
+}
